@@ -20,7 +20,7 @@
 		"@astrojs/netlify": "^8.2.6",
 		"@astrojs/vercel": "^11.0.10",
 		"@storyblok/api-client": "^0.15.0",
-		"@storyblok/astro": "^11.0.0",
+		"@storyblok/astro": "^11.0.1",
 		"astro": "^7.3.3"
 	},
 	"overrides": {
